@@ -6,7 +6,7 @@ import Projects from '../IndividualCards/Projects/Projects';
 import Contact from '../IndividualCards/Contact/Contact';
 import Credits from '../IndividualCards/Credits/Credits';
 
-const CardList = ({ scrollTheRoot }) => {
+const CardList = () => {
   const cards = useSelector((state) => state.cards.cards);
   let itemsArr = [];
   for (let i = 0; i < cards.length; i++) {
@@ -26,7 +26,6 @@ const CardList = ({ scrollTheRoot }) => {
           key={i}
           id={cards[i].id}
           cardNum={i}
-          scrollTheRoot={scrollTheRoot}
         />
       );
     } else if (i === 2) {
