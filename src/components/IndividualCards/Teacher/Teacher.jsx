@@ -18,11 +18,10 @@ let skills = [
   'Participating in all kinds of meetings'
 ];
 
-const Teacher = ({ title, id, cardNum }) => {
+const Teacher = ({ title, id }) => {
   return (
     <CustomCard3
       id={id}
-      cardNum={cardNum}
       title={title}>
       <h3 className="teacherSubtitle">
         Math teacher licensed to teach in Virginia, West Virginia, Tennessee,

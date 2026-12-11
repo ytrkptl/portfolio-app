@@ -17,11 +17,10 @@ let credits = [
   'Math Processor Logo from http://www.clker.com/clipart-math-processor.html'
 ];
 
-const Credits = ({ title, id, cardNum }) => {
+const Credits = ({ title, id }) => {
   return (
     <CustomCard3
       id={id}
-      cardNum={cardNum}
       title={title}>
       <h3 className="creditsSubtitle">
         Some resources and/or tools I used to create this App:
