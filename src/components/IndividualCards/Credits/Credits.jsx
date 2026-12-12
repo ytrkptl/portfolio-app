@@ -1,4 +1,3 @@
-import React from 'react';
 import CustomCard3 from '../../Card-wrapper/CustomCard3';
 
 import './Credits.css';
