@@ -12,7 +12,7 @@ import {
 } from '@/redux/projects/projects.reducer';
 import './Projects.css';
 
-const Projects = ({ title, id, cardNum }) => {
+const Projects = ({ title, id }) => {
   const [isModalOpen, openTheModal] = useState(false);
   const [modalId, setModalId] = useState(null);
   const dispatch = useDispatch();
@@ -34,7 +34,6 @@ const Projects = ({ title, id, cardNum }) => {
     return (
       <CustomCard3
         id={id}
-        cardNum={cardNum}
         title={title}>
         <div>Loading projects...</div>
       </CustomCard3>
@@ -45,7 +44,6 @@ const Projects = ({ title, id, cardNum }) => {
     return (
       <CustomCard3
         id={id}
-        cardNum={cardNum}
         title={title}>
         <div>Error loading projects: {error}</div>
       </CustomCard3>
@@ -55,7 +53,6 @@ const Projects = ({ title, id, cardNum }) => {
   return (
     <CustomCard3
       id={id}
-      cardNum={cardNum}
       title={title}>
       <h3 className="projectSubtitle">
         On a side note, be sure to{' '}

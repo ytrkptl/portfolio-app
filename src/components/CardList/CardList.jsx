@@ -16,7 +16,6 @@ const CardList = ({ scrollTheRoot }) => {
           title={cards[i].name}
           key={i}
           id={cards[i].id}
-          cardNum={i}
         />
       );
     } else if (i === 1) {
@@ -25,7 +24,6 @@ const CardList = ({ scrollTheRoot }) => {
           title={cards[i].name}
           key={i}
           id={cards[i].id}
-          cardNum={i}
           scrollTheRoot={scrollTheRoot}
         />
       );
@@ -35,7 +33,6 @@ const CardList = ({ scrollTheRoot }) => {
           title={cards[i].name}
           key={i}
           id={cards[i].id}
-          cardNum={i}
         />
       );
     } else if (i === 3) {
@@ -46,7 +43,6 @@ const CardList = ({ scrollTheRoot }) => {
           title={cards[i].name}
           key={i}
           id={cards[i].id}
-          cardNum={i}
         />
       );
     } else if (i === 5) {
@@ -55,7 +51,6 @@ const CardList = ({ scrollTheRoot }) => {
           title={cards[i].name}
           key={i}
           id={cards[i].id}
-          cardNum={i}
         />
       );
     } else {
@@ -64,7 +59,6 @@ const CardList = ({ scrollTheRoot }) => {
           title={cards[i].name}
           key={i}
           id={cards[i].id}
-          cardNum={i}
         />
       );
     }

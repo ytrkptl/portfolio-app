@@ -3,13 +3,12 @@ import CustomCard3 from '../../Card-wrapper/CustomCard3';
 import ButtonInCard from '../../Button-in-card/Button-in-card';
 import './AboutMe.css';
 
-const AboutMe = ({ title, id, cardNum }) => {
+const AboutMe = ({ title, id }) => {
   const [readMore, setReadMore] = useState(false);
 
   return (
     <CustomCard3
       id={id}
-      cardNum={cardNum}
       title={title}>
       <p className="aboutMePara1">
         I am a Web Developer at Virginia Tech who formerly taught math in

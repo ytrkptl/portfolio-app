@@ -2,11 +2,10 @@ import CustomCard3 from '../../Card-wrapper/CustomCard3';
 import ButtonInCard from '../../Button-in-card/Button-in-card';
 import './Contact.css';
 
-const Contact = ({ title, id, cardNum }) => {
+const Contact = ({ title, id }) => {
   return (
     <CustomCard3
       id={id}
-      cardNum={cardNum}
       title={title}>
       <h3 className="contactSubtitle">
         Get in touch with me by filling out the form below or email me at {` `}

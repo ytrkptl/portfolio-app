@@ -38,11 +38,10 @@ let skills = [
   'Cypress'
 ];
 
-const Developer = ({ title, id, cardNum }) => {
+const Developer = ({ title, id }) => {
   return (
     <CustomCard3
       id={id}
-      cardNum={cardNum}
       title={title}>
       <h3 className="devSubtitle">
         I&apos;ve built my projects with the following, i.e. have experience
