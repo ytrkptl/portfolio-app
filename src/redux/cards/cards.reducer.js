@@ -20,12 +20,7 @@ const INITIAL_STATE = {
 export const cardsSlice = createSlice({
   name: 'cards',
   initialState: INITIAL_STATE,
-  reducers: {
-    setCards(state, action) {
-      state.cards = action.payload;
-    }
-  }
+  reducers: {}
 });
 
-export const { setCards } = cardsSlice.actions;
 export const cardsReducer = cardsSlice.reducer;

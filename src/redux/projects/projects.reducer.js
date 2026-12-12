@@ -23,11 +23,7 @@ export const fetchProjects = createAsyncThunk(
 export const projectsSlice = createSlice({
   name: 'projects',
   initialState: INITIAL_STATE,
-  reducers: {
-    setProjects(state, action) {
-      state.projectsData = action.payload;
-    }
-  },
+  reducers: {},
   extraReducers: (builder) => {
     builder
       .addCase(fetchProjects.pending, (state) => {
@@ -44,6 +40,5 @@ export const projectsSlice = createSlice({
   }
 });
 
-export const { setProjects } = projectsSlice.actions;
 export const projectsReducer = projectsSlice.reducer;
 export const selectProjects = (state) => state.projects.projectsData;
