@@ -5,11 +5,10 @@ import Footer from './components/Footer/Footer';
 import arrow from './assets/arrow2.png';
 import './App.css';
 import { Link, Route, Routes, useNavigate } from 'react-router';
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 import { useScrollTo } from './custom-hooks/use-scroll-to.js';
 
 function Layout({ children }) {
-  const rootDivRef = useRef(null);
   const navigate = useNavigate();
   const scrollTo = useScrollTo();
 
@@ -67,10 +66,7 @@ function Layout({ children }) {
   };
 
   return (
-    <div
-      className="App"
-      ref={rootDivRef}
-      onScroll={scroll}>
+    <div className="App">
       <Navigation
         scrollToFromMenu={scrollToFromMenu}
         scrollToTop={scrollToTop}
@@ -108,7 +104,7 @@ function Home() {
     <div>
       <Banner />
       <div className="cardListParent">
-        <CardList scrollTo={scrollTo} />
+        <CardList />
       </div>
     </div>
   );
